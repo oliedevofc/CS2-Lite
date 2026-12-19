@@ -27,6 +27,10 @@ Uma engine leve para jogar no estilo do Counter-Strike 2 em PCs modestos. Projet
 
 > Mapas, modelos e sons são da Valve e não são distribuídos aqui: o launcher os converte do CS2 instalado no seu PC.
 
+## Atualizar
+
+A partir da versão 0.2, o launcher pergunta ao GitHub, ao abrir, se saiu versão nova e mostra o botão **BAIXAR**. Feche o launcher e extraia o zip novo por cima da mesma pasta (a que contém `CS2 Lite.exe`), aceitando substituir. O conteúdo já montado continua valendo. Quem tem a 0.1 precisa baixar a nova por aqui.
+
 ## Requisitos
 
 - Windows 10 ou 11, 64 bits
