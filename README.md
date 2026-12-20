@@ -7,7 +7,8 @@ Uma engine leve para jogar no estilo do Counter-Strike 2 em PCs modestos. Projet
 ## O que já tem
 
 - Partida contra bots nos modos competitivo, curto e mata-mata
-- Dust II, Mirage, Inferno e Cache
+- 19 mapas do CS2, e você escolhe quais instalar
+- Escolha de equipe ao entrar na partida, como no CS2
 - Partida em LAN, com os bots completando os times
 - Inventário local com skins, float e pattern à sua escolha
 - Modo `-low` para PCs fracos
@@ -20,7 +21,7 @@ Uma engine leve para jogar no estilo do Counter-Strike 2 em PCs modestos. Projet
 
 1. Tenha o **Counter-Strike 2** instalado pela Steam (é gratuito). Os arquivos dele não são alterados.
 2. Baixe o zip em **Releases** e extraia tudo numa pasta sua, num disco com 40 GB livres.
-3. Abra `CS2 Lite.exe` e clique em **MONTAR JOGO**. É feito uma vez só: num PC com 16 GB de RAM levou 1h25. Feche os outros programas antes, porque a leitura dos mapas chega a usar 10 GB de memória. Se parar no meio, clique de novo: continua de onde estava.
+3. Abra `CS2 Lite.exe`, clique em **MONTAR JOGO** e escolha os mapas. É feito uma vez só: com 4 mapas, num PC com 16 GB de RAM, levou 1h25. Depois, em **Escolher mapas**, dá para adicionar ou remover sem refazer o resto. Feche os outros programas antes, porque a leitura dos mapas chega a usar 10 GB de memória. Se parar no meio, clique de novo: continua de onde estava.
 4. Clique em **JOGAR**.
 
 ![Launcher](imagens/launcher.jpg)
