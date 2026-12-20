@@ -30,7 +30,9 @@ Uma engine leve para jogar no estilo do Counter-Strike 2 em PCs modestos. Projet
 
 ## Atualizar
 
-A partir da versão 0.2, o launcher pergunta ao GitHub, ao abrir, se saiu versão nova e mostra o botão **BAIXAR**. Feche o launcher e extraia o zip novo por cima da mesma pasta (a que contém `CS2 Lite.exe`), aceitando substituir. O conteúdo já montado continua valendo. Quem tem a 0.1 precisa baixar a nova por aqui.
+A partir da versão 0.4, o jogo se atualiza sozinho: quando sai versão nova, o menu avisa, baixa só o que mudou (é preciso entrar com o Discord) e pede para reiniciar. Se a versão trouxer conteúdo novo do CS2, o menu mostra **MONTAR**, que monta só essas partes.
+
+Quem tem a 0.1, 0.2 ou 0.3 precisa baixar a 0.4 por aqui uma vez: feche o jogo e o launcher e extraia o zip por cima da mesma pasta (a que contém `CS2 Lite.exe`), aceitando substituir. O conteúdo já montado continua valendo.
 
 ## Requisitos
 
