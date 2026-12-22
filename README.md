@@ -1,49 +1,70 @@
 # Project Branch: CS2 Lite Edition
 
-Uma engine leve para jogar no estilo do Counter-Strike 2 em PCs modestos. Projeto de fãs, em desenvolvimento.
+**English** | [Português](README.pt-BR.md)
 
-![Menu principal](imagens/menu.jpg)
+A light engine for Counter-Strike 2 style matches on modest PCs. A fan project, still in testing. The game itself is in Brazilian Portuguese.
 
-## O que já tem
+![Main menu](imagens/menu.jpg)
 
-- Partida contra bots nos modos competitivo, curto e mata-mata
-- 19 mapas do CS2, e você escolhe quais instalar
-- Escolha de equipe ao entrar na partida, como no CS2
-- Partida em LAN, com os bots completando os times
-- Inventário local com skins, float e pattern à sua escolha
-- Modo `-low` para PCs fracos
+## What it has
+
+- Matches against bots: competitive, short and deathmatch
+- 19 CS2 maps; you choose which ones to install
+- Online matches with a room code, straight from one PC to the other, and LAN matches. Bots fill the empty places
+- Team select, match intro and buy menu with 3D agents
+- Friends list with friend codes and invites
+- Levels and XP, cases, skins, stickers and charms saved to your account
+- A light rendering path for weak PCs (**PC fraco** in the launcher)
+- Updates itself from the menu
+
+Playing against bots and on LAN needs no account. Online matches, friends, levels and the inventory use a Discord login.
 
 | | |
 |---|---|
-| ![Mirage](imagens/mirage.jpg) | ![Inferno](imagens/inferno.jpg) |
+| ![Play panel](imagens/play.jpg) | ![Loadout](imagens/loadout.jpg) |
+| ![Team select](imagens/team_select.jpg) | ![Match intro](imagens/intro.jpg) |
+| ![Buy menu](imagens/buy_menu.jpg) | ![Inferno](imagens/inferno.jpg) |
+
+![Anubis](imagens/anubis.jpg)
+
+*Screenshots: version 22.12.26.*
 
 ## Download
 
-1. Tenha o **Counter-Strike 2** instalado pela Steam (é gratuito). Os arquivos dele não são alterados.
-2. Baixe o zip em **Releases** e extraia tudo numa pasta sua, num disco com 40 GB livres.
-3. Abra `CS2 Lite.exe`, clique em **MONTAR JOGO** e escolha os mapas. É feito uma vez só: com 4 mapas, num PC com 16 GB de RAM, levou 1h25. Depois, em **Escolher mapas**, dá para adicionar ou remover sem refazer o resto. Feche os outros programas antes, porque a leitura dos mapas chega a usar 10 GB de memória. Se parar no meio, clique de novo: continua de onde estava.
-4. Clique em **JOGAR**.
+1. Install **Counter-Strike 2** from Steam (it is free). Its files are not changed.
+2. Get the zip from [**Releases**](https://github.com/oliedevofc/CS2-Lite/releases) and extract all of it to a folder of your own, on a drive with 40 GB free.
+3. Open `CS2 Lite.exe`. On a weak PC, tick **PC fraco** first. Click **MONTAR JOGO** (build the game) and choose your maps.
+4. When it is done, click **JOGAR** (play).
 
-![Launcher](imagens/launcher.jpg)
+Building happens once and can take more than an hour: 4 maps took 1h25 on a PC with 16 GB of RAM, before the lighter build for weak PCs existed. Close other programs first, since reading the maps can use up to 10 GB of memory. If it stops halfway, click again and it goes on from there. **Escolher mapas** (choose maps) adds or removes maps later.
 
-> Mapas, modelos e sons são da Valve e não são distribuídos aqui: o launcher os converte do CS2 instalado no seu PC.
+| | |
+|---|---|
+| ![Launcher](imagens/launcher.jpg) | ![Choosing maps](imagens/launcher_maps.jpg) |
 
-## Atualizar
+> Maps, models and sounds belong to Valve and are not distributed here: the launcher converts them from the CS2 installed on your PC.
 
-A partir da versão 0.4, o jogo se atualiza sozinho: quando sai versão nova, o menu avisa, baixa só o que mudou (é preciso entrar com o Discord) e pede para reiniciar. Se a versão trouxer conteúdo novo do CS2, o menu mostra **MONTAR**, que monta só essas partes.
+## Updating
 
-Quem tem a 0.1, 0.2 ou 0.3 precisa baixar a 0.4 por aqui uma vez: feche o jogo e o launcher e extraia o zip por cima da mesma pasta (a que contém `CS2 Lite.exe`), aceitando substituir. O conteúdo já montado continua valendo.
+The zip in Releases may be older than the latest version. Log in with Discord in the menu and the game offers the update, downloads only what changed and asks to restart. When a version needs new content from CS2, the menu shows **MONTAR**, which builds only those parts.
 
-## Requisitos
+Versions 0.1 to 0.3 cannot update themselves: close the game and the launcher and extract the new zip over the same folder (the one with `CS2 Lite.exe`), replacing the files. The content you already built stays.
 
-- Windows 10 ou 11, 64 bits
-- Placa de vídeo com DirectX 10 ou mais nova
-- Counter-Strike 2 instalado, para montar o conteúdo
+## Requirements
 
-## Problemas
+- Windows 10 or 11, 64-bit
+- A DirectX 10 graphics card or newer
+- Counter-Strike 2 installed, to build the content
 
-Abra uma *issue* com a descrição e anexe `bin/lite_log.txt` e `bin/lite_erro.txt`. Antes de anexar, confira se o caminho da pasta que aparece neles não mostra seu nome.
+## Known limits
 
-## Aviso
+- **Online:** some connections, such as mobile data, cannot reach each other directly, and the game says so. In a direct match, the players' PCs see each other's IP address.
+- **Windows warning:** the program has no digital signature, so Windows may warn about it, and Defender has flagged some builds by mistake. The SHA-256 of each zip is in its release notes, so you can check that your download is the original.
 
-O código-fonte não está neste repositório. Projeto sem fins lucrativos e sem ligação com a Valve. Counter-Strike, CS2 e seus conteúdos pertencem à Valve Corporation. Usa [quickjs-ng](https://github.com/quickjs-ng/quickjs), [Source 2 Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat), Python, numpy, Pillow e a fonte Barlow; as licenças estão no zip.
+## Problems
+
+Open an *issue* describing what happened and attach `bin/lite_log.txt` and `bin/lite_erro.txt`. Copy them right after the problem, because they start over each time the game opens. Check first that the folder path inside them does not show your name.
+
+## Notice
+
+The source code is not in this repository. This is a non-profit project with no connection to Valve. Counter-Strike, CS2 and their content belong to Valve Corporation. It uses [quickjs-ng](https://github.com/quickjs-ng/quickjs), [Source 2 Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat), Python, numpy, Pillow and the Barlow font; the licences are in the zip.
