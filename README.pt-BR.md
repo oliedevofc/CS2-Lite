@@ -9,15 +9,17 @@ Uma engine leve para jogar no estilo do Counter-Strike 2 em PCs modestos. Projet
 ## O que já tem
 
 - Partidas contra bots: competitivo, curto e mata-mata
+- Bots que conversam no chat e seguem a call que você escreve
 - 19 mapas do CS2, e você escolhe quais instalar
 - Partidas online com código de sala, direto de um PC ao outro, e partidas em LAN. Os bots completam os times
+- Chat de voz entre os jogadores da partida
 - Seleção de time, apresentação e loja com agentes em 3D
 - Lista de amigos com código e convites
 - Nível e XP, caixas, skins, adesivos e chaveiros guardados na sua conta
 - Render leve para PCs fracos (**PC fraco** no launcher)
 - Atualização pelo próprio menu
 
-Jogar contra bots e em LAN não precisa de conta. Partidas online, amigos, nível e inventário usam o login do Discord.
+A partir da versão 26.12.26, o jogo pede login com o Discord para abrir. Só a primeira entrada precisa de internet; depois dá para jogar contra bots e em LAN sem conexão.
 
 | | |
 |---|---|
@@ -46,7 +48,7 @@ A montagem é feita uma vez só e pode passar de uma hora: 4 mapas levaram 1h25 
 
 ## Atualizar
 
-O zip de Releases pode ser mais antigo que a última versão. Entre com o Discord no menu: o jogo oferece a atualização, baixa só o que mudou e pede para reiniciar. Se a versão precisar de conteúdo novo do CS2, o menu mostra **MONTAR**, que monta só essas partes.
+O zip de Releases pode ser mais antigo que a última versão. Entre com o Discord: o menu oferece a atualização, baixa só o que mudou e pede para reiniciar. Se a versão precisar de conteúdo novo do CS2, o menu mostra **MONTAR**, que monta só essas partes.
 
 As versões 0.1 a 0.3 não se atualizam sozinhas: feche o jogo e o launcher e extraia o zip novo por cima da mesma pasta (a que contém `CS2 Lite.exe`), aceitando substituir. O conteúdo já montado continua valendo.
 
@@ -67,4 +69,4 @@ Abra uma *issue* contando o que aconteceu e anexe `bin/lite_log.txt` e `bin/lite
 
 ## Aviso
 
-O código-fonte não está neste repositório. Projeto sem fins lucrativos e sem ligação com a Valve. Counter-Strike, CS2 e seus conteúdos pertencem à Valve Corporation. Usa [quickjs-ng](https://github.com/quickjs-ng/quickjs), [Source 2 Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat), Python, numpy, Pillow e a fonte Barlow; as licenças estão no zip.
+O código-fonte não está neste repositório. Projeto sem fins lucrativos e sem ligação com a Valve. Counter-Strike, CS2 e seus conteúdos pertencem à Valve Corporation. Usa [quickjs-ng](https://github.com/quickjs-ng/quickjs), [Opus](https://opus-codec.org), [Source 2 Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat), Python, numpy, Pillow e a fonte Barlow; as licenças estão no zip.
