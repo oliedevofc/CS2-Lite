@@ -16,8 +16,9 @@ Uma engine leve para jogar no estilo do Counter-Strike 2 em PCs modestos. Projet
 - Seleção de time, apresentação e loja com agentes em 3D
 - Lista de amigos com código e convites
 - Nível e XP, caixas, skins, adesivos e chaveiros guardados na sua conta
+- Launcher que abre direto num mapa, ajusta o vídeo, confere e repara o programa
 - Render leve para PCs fracos (**PC fraco** no launcher)
-- Atualização pelo próprio menu
+- Atualização pelo launcher e pelo menu do jogo
 
 A partir da versão 26.12.26, o jogo pede login com o Discord para abrir. Só a primeira entrada precisa de internet; depois dá para jogar contra bots e em LAN sem conexão.
 
@@ -29,16 +30,16 @@ A partir da versão 26.12.26, o jogo pede login com o Discord para abrir. Só a 
 
 ![Anubis](imagens/anubis.jpg)
 
-*Fotos: versão 22.12.26.*
+*Fotos do jogo: versão 22.12.26.*
 
 ## Download
 
 1. Tenha o **Counter-Strike 2** instalado pela Steam (é gratuito). Os arquivos dele não são alterados.
 2. Baixe o zip em [**Releases**](https://github.com/oliedevofc/CS2-Lite/releases) e extraia tudo numa pasta sua, num disco com 40 GB livres.
-3. Abra `CS2 Lite.exe`. Num PC fraco, marque antes **PC fraco**. Clique em **MONTAR JOGO** e escolha os mapas.
+3. Abra `CS2 Lite.exe`. Num PC fraco, ligue antes **PC fraco** em **Vídeo**. Clique em **MONTAR** e escolha os mapas.
 4. Quando terminar, clique em **JOGAR**.
 
-A montagem é feita uma vez só e pode passar de uma hora: 4 mapas levaram 1h25 num PC com 16 GB de RAM, antes de existir a montagem mais leve para PC fraco. Feche os outros programas, porque a leitura dos mapas chega a usar 10 GB de memória. Se parar no meio, clique de novo: continua de onde estava. Em **Escolher mapas** dá para adicionar ou remover depois.
+A montagem é feita uma vez só e pode passar de uma hora: 4 mapas levaram 1h25 num PC com 16 GB de RAM, antes de existir a montagem mais leve para PC fraco. Feche os outros programas, porque a leitura dos mapas chega a usar 10 GB de memória. Se parar no meio, clique de novo: continua de onde estava. Em **Mapas** dá para pôr ou tirar depois.
 
 | | |
 |---|---|
@@ -48,7 +49,9 @@ A montagem é feita uma vez só e pode passar de uma hora: 4 mapas levaram 1h25 
 
 ## Atualizar
 
-O zip de Releases pode ser mais antigo que a última versão. Entre com o Discord: o menu oferece a atualização, baixa só o que mudou e pede para reiniciar. Se a versão precisar de conteúdo novo do CS2, o menu mostra **MONTAR**, que monta só essas partes.
+Quando sai uma versão nova, o launcher avisa, e o botão **Atualizar** baixa só o que mudou. Para isso, é preciso ter entrado com o Discord no jogo uma vez. O menu do jogo também oferece a atualização. Se a versão precisar de conteúdo novo do CS2, aparece **MONTAR**, que monta só essas partes.
+
+O launcher até a 26.12.26 só abre a página do download. Quem está nela pode atualizar pelo menu do jogo ou extrair o zip novo por cima da pasta. Daí em diante, o launcher atualiza sozinho com um clique.
 
 As versões 0.1 a 0.3 não se atualizam sozinhas: feche o jogo e o launcher e extraia o zip novo por cima da mesma pasta (a que contém `CS2 Lite.exe`), aceitando substituir. O conteúdo já montado continua valendo.
 

@@ -16,8 +16,9 @@ A light engine for Counter-Strike 2 style matches on modest PCs. A fan project, 
 - Team select, match intro and buy menu with 3D agents
 - Friends list with friend codes and invites
 - Levels and XP, cases, skins, stickers and charms saved to your account
+- A launcher that opens straight into a map, sets the video options, checks and repairs the program
 - A light rendering path for weak PCs (**PC fraco** in the launcher)
-- Updates itself from the menu
+- Updates itself from the launcher and from the game's menu
 
 From version 26.12.26 on, the game asks for a Discord login to open. Only the first login needs the internet; after it you can play against bots and on LAN offline.
 
@@ -29,16 +30,16 @@ From version 26.12.26 on, the game asks for a Discord login to open. Only the fi
 
 ![Anubis](imagens/anubis.jpg)
 
-*Screenshots: version 22.12.26.*
+*Game screenshots: version 22.12.26.*
 
 ## Download
 
 1. Install **Counter-Strike 2** from Steam (it is free). Its files are not changed.
 2. Get the zip from [**Releases**](https://github.com/oliedevofc/CS2-Lite/releases) and extract all of it to a folder of your own, on a drive with 40 GB free.
-3. Open `CS2 Lite.exe`. On a weak PC, tick **PC fraco** first. Click **MONTAR JOGO** (build the game) and choose your maps.
+3. Open `CS2 Lite.exe`. On a weak PC, turn on **PC fraco** in **Vídeo** first. Click **MONTAR** (build) and choose your maps.
 4. When it is done, click **JOGAR** (play).
 
-Building happens once and can take more than an hour: 4 maps took 1h25 on a PC with 16 GB of RAM, before the lighter build for weak PCs existed. Close other programs first, since reading the maps can use up to 10 GB of memory. If it stops halfway, click again and it goes on from there. **Escolher mapas** (choose maps) adds or removes maps later.
+Building happens once and can take more than an hour: 4 maps took 1h25 on a PC with 16 GB of RAM, before the lighter build for weak PCs existed. Close other programs first, since reading the maps can use up to 10 GB of memory. If it stops halfway, click again and it goes on from there. **Mapas** adds or removes maps later.
 
 | | |
 |---|---|
@@ -48,7 +49,9 @@ Building happens once and can take more than an hour: 4 maps took 1h25 on a PC w
 
 ## Updating
 
-The zip in Releases may be older than the latest version. Log in with Discord and the menu offers the update, downloads only what changed and asks to restart. When a version needs new content from CS2, the menu shows **MONTAR**, which builds only those parts.
+When a new version is out, the launcher tells you, and its **Atualizar** (update) button downloads only what changed. You must have logged in to the game with Discord once. The game's menu offers the update too. When a version needs new content from CS2, **MONTAR** appears and builds only those parts.
+
+The launcher up to 26.12.26 only opens the download page. If you have it, update from the game's menu or extract the new zip over the folder. From then on, the launcher updates with one click.
 
 Versions 0.1 to 0.3 cannot update themselves: close the game and the launcher and extract the new zip over the same folder (the one with `CS2 Lite.exe`), replacing the files. The content you already built stays.
 
